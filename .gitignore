@@ -1,0 +1,8 @@
+# Raw dataset is NOT committed (download it from the brief)
+data_raw/
+orders.csv
+customers.csv
+experiment_assignment.csv
+*.zip
+__pycache__/
+.ipynb_checkpoints/
